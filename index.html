@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>
+      Golden Crumb Bakery | Fresh Bread, Cakes and Pastries in Ibadan
+    </title>
+    <meta
+      name="description"
+      content="Golden Crumb Bakery in Ibadan bakes fresh bread, custom cakes, pastries and small chops daily. Order online for pickup or delivery."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Nunito:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap nav">
+        <a class="logo" href="#home">🥐 Golden Crumb</a>
+        <button
+          class="menu-btn"
+          id="mb"
+          aria-expanded="false"
+          aria-controls="links"
+        >
+          Menu
+        </button>
+        <nav aria-label="Main">
+          <ul id="links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#order">Order</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <div class="hero" id="home">
+        <div class="wrap">
+          <div>
+            <span class="tag">Baked fresh every morning in Ibadan</span>
+            <h1>Warm bread, sweet cakes, made with love.</h1>
+            <p>
+              From soft loaves to custom celebration cakes, everything at Golden
+              Crumb is baked from scratch with quality ingredients. Order today
+              for pickup or delivery.
+            </p>
+            <div class="cta">
+              <a class="btn" href="#order">Order Now</a
+              ><a class="btn alt" href="#menu">See Our Menu</a>
+            </div>
+          </div>
+          <div class="art" role="img" aria-label="Fresh croissant illustration">
+            🥐
+          </div>
+        </div>
+      </div>
+
+      <div class="trust">
+        <div class="wrap">
+          <span>✔ Baked fresh daily</span><span>✔ Real butter and eggs</span
+          ><span>✔ Delivery across Ibadan</span><span>✔ Custom cakes</span>
+        </div>
+      </div>
+
+      <section id="why">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <h2>Why Choose Golden Crumb</h2>
+            <p>Quality you can taste in every bite.</p>
+          </div>
+          <div class="grid">
+            <div class="card feat reveal">
+              <div class="ic">🌾</div>
+              <h3>Quality Ingredients</h3>
+              <p>
+                We use fresh eggs, real butter and quality flour. No shortcuts.
+              </p>
+            </div>
+            <div class="card feat reveal">
+              <div class="ic">⏰</div>
+              <h3>Baked Same Day</h3>
+              <p>
+                Everything is made the day you receive it, so it is always
+                fresh.
+              </p>
+            </div>
+            <div class="card feat reveal">
+              <div class="ic">🎨</div>
+              <h3>Custom Designs</h3>
+              <p>
+                Tell us your idea and we will create a cake that matches your
+                event.
+              </p>
+            </div>
+            <div class="card feat reveal">
+              <div class="ic">🚚</div>
+              <h3>Fast Delivery</h3>
+              <p>Safe and timely delivery to your home, office or venue.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="menu" style="padding-top: 0">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <h2>Our Menu</h2>
+            <p>Freshly baked. Prices in Naira.</p>
+          </div>
+          <div class="tabs" id="tabs" role="group" aria-label="Filter menu">
+            <button class="tab" data-f="all" aria-pressed="true">All</button>
+            <button class="tab" data-f="bread" aria-pressed="false">
+              Bread
+            </button>
+            <button class="tab" data-f="cakes" aria-pressed="false">
+              Cakes
+            </button>
+            <button class="tab" data-f="pastries" aria-pressed="false">
+              Pastries
+            </button>
+            <button class="tab" data-f="snacks" aria-pressed="false">
+              Small Chops
+            </button>
+          </div>
+          <div class="grid" id="items"></div>
+        </div>
+      </section>
+
+      <section class="about" id="about">
+        <div class="wrap">
+          <div class="reveal">
+            <h2>Baked with care since 2015</h2>
+            <p>
+              Golden Crumb started as a small home kitchen with one oven and a
+              big dream. Today we serve families, offices and event planners
+              across Ibadan with fresh, tasty baked goods.
+            </p>
+            <p>
+              We use real butter, fresh eggs and no shortcuts. Every loaf and
+              cake is made the same day you receive it.
+            </p>
+          </div>
+          <div class="stats reveal">
+            <div class="stat"><b>9+</b>Years baking</div>
+            <div class="stat"><b>5k+</b>Happy customers</div>
+            <div class="stat"><b>30+</b>Daily items</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="favs">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <h2>Customer Favourites</h2>
+            <p>The treats people order again and again.</p>
+          </div>
+          <div class="grid">
+            <article class="card fav reveal">
+              <span class="badge">Best Seller</span>
+              <div class="pic" aria-hidden="true">🎂</div>
+              <div class="body">
+                <h3>Celebration Cake</h3>
+                <p>
+                  Moist layers with smooth buttercream, made to your design.
+                </p>
+                <span class="price">from ₦25,000</span>
+              </div>
+            </article>
+            <article class="card fav reveal">
+              <span class="badge">Popular</span>
+              <div class="pic" aria-hidden="true">🥐</div>
+              <div class="body">
+                <h3>Butter Croissant</h3>
+                <p>Flaky layers baked golden every morning.</p>
+                <span class="price">₦1,200</span>
+              </div>
+            </article>
+            <article class="card fav reveal">
+              <span class="badge">Party Pick</span>
+              <div class="pic" aria-hidden="true">🍤</div>
+              <div class="body">
+                <h3>Small Chops Pack</h3>
+                <p>A mixed tray that is perfect for 10 guests.</p>
+                <span class="price">₦15,000</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="reviews" id="reviews">
+        <div class="wrap">
+          <div class="sec-head reveal"><h2>What Customers Say</h2></div>
+          <div class="grid">
+            <div class="quote reveal">
+              “The birthday cake was beautiful and tasted even better. Everyone
+              asked where I got it.”<small>Adaeze O.</small>
+            </div>
+            <div class="quote reveal">
+              “Their bread is always soft and fresh. I pick up two loaves every
+              week.”<small>Tunde A.</small>
+            </div>
+            <div class="quote reveal">
+              “We ordered small chops for our office party and delivery was
+              right on time.”<small>Funke B.</small>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="how">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <h2>How Ordering Works</h2>
+            <p>Simple and stress free.</p>
+          </div>
+          <div class="steps">
+            <div class="step reveal">
+              <h3>Choose</h3>
+              <p>Pick your items from our menu or tell us your custom idea.</p>
+            </div>
+            <div class="step reveal">
+              <h3>Confirm</h3>
+              <p>Send the order form and we will confirm the price and date.</p>
+            </div>
+            <div class="step reveal">
+              <h3>Enjoy</h3>
+              <p>Pick up at our shop or receive fresh delivery at your door.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" class="about">
+        <div class="wrap" style="display: block">
+          <div class="sec-head reveal"><h2>Frequently Asked Questions</h2></div>
+          <div class="faq">
+            <details>
+              <summary>How early should I order a cake?</summary>
+              <p>
+                We recommend at least 48 hours before you need it. Large or
+                detailed designs may need more time.
+              </p>
+            </details>
+            <details>
+              <summary>Do you deliver outside Ibadan?</summary>
+              <p>
+                Our main delivery area is Ibadan. Contact us for other locations
+                and we will see what is possible.
+              </p>
+            </details>
+            <details>
+              <summary>Can you make cakes for special diets?</summary>
+              <p>
+                Yes. Tell us what you need when you order and we will do our
+                best to match it.
+              </p>
+            </details>
+            <details>
+              <summary>How do I pay?</summary>
+              <p>
+                We accept bank transfer and cash on pickup. Cake orders need a
+                deposit to confirm.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <div class="banner">
+        <div class="wrap">
+          <h2>Planning an event?</h2>
+          <p>
+            Weddings, birthdays, office parties and more. Let us bake something
+            special for your day.
+          </p>
+          <a class="btn" href="#order">Request a Quote</a>
+        </div>
+      </div>
+
+      <section class="order" id="order">
+        <div class="wrap">
+          <form id="f" novalidate>
+            <h2>Place an Order</h2>
+            <label
+              >Full name<input id="n" autocomplete="name" required /><span
+                class="err"
+                id="en"
+              ></span
+            ></label>
+            <label
+              >Phone number<input
+                id="p"
+                type="tel"
+                autocomplete="tel"
+                required /><span class="err" id="ep"></span
+            ></label>
+            <label
+              >What would you like?
+              <select id="s">
+                <option>Bread</option>
+                <option>Custom cake</option>
+                <option>Pastries</option>
+                <option>Small chops</option>
+              </select></label
+            >
+            <label
+              >Needed on<input id="d" type="date" required /><span
+                class="err"
+                id="ed"
+              ></span
+            ></label>
+            <label
+              >Details (size, flavour, quantity)<textarea
+                id="m"
+                rows="3"
+              ></textarea>
+            </label>
+            <button class="btn" type="submit">Send Order Request</button>
+            <div class="ok" id="ok" role="status">
+              <b>Thank you!</b> Your order details are ready. Tap below to send
+              them to us on WhatsApp and we will confirm quickly.<br /><br /><a
+                class="btn"
+                id="wa"
+                href="#"
+                target="_blank"
+                rel="noopener"
+                >Send on WhatsApp</a
+              >
+            </div>
+          </form>
+          <div class="info">
+            <h2>Visit or Call Us</h2>
+            <h3>Address</h3>
+            <p>12 Bodija Market Road, Ibadan, Oyo State, Nigeria</p>
+            <h3>Opening hours</h3>
+            <p>
+              Monday to Saturday: 7:00am to 7:00pm<br />Sunday: 12:00pm to
+              6:00pm
+            </p>
+            <h3>Contact</h3>
+            <p>
+              Phone: <a href="tel:+2348000000000">0800 000 0000</a><br />Email:
+              <a href="mailto:hello@goldencrumb.example"
+                >hello@goldencrumb.example</a
+              >
+            </p>
+            <h3>Delivery</h3>
+            <p>
+              We deliver across Ibadan. Cake orders need at least 48 hours
+              notice.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <div class="fcols">
+          <div>
+            <h4>🥐 Golden Crumb</h4>
+            <p>Fresh bread, cakes and pastries baked with love in Ibadan.</p>
+          </div>
+          <div>
+            <h4>Quick Links</h4>
+            <a href="#menu">Menu</a><a href="#about">About</a
+            ><a href="#faq">FAQ</a><a href="#order">Order</a>
+          </div>
+          <div>
+            <h4>Hours</h4>
+            <p>Mon to Sat: 7am to 7pm</p>
+            <p>Sunday: 12pm to 6pm</p>
+          </div>
+          <div>
+            <h4>Contact</h4>
+            <p>12 Bodija Market Road, Ibadan</p>
+            <a href="tel:+2348000000000">0800 000 0000</a>
+          </div>
+        </div>
+        © <span id="y">2026</span> Golden Crumb Bakery. All rights reserved.
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
